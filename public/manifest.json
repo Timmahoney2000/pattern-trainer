@@ -1,0 +1,12 @@
+{
+  "name": "Pattern Trainer",
+  "short_name": "Patterns",
+  "description": "Daily reps for recognizing coding patterns.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B0E14",
+  "theme_color": "#0B0E14",
+  "icons": [
+    { "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
